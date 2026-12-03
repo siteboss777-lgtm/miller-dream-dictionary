@@ -1,0 +1,25 @@
+{
+  "title": "Miller's Ten Thousand Dreams Interpreted (1901), structured",
+  "upload_type": "dataset",
+  "description": "<p>Gustavus Hindman Miller's 1901 dream dictionary, <em>Ten Thousand Dreams Interpreted, or What's in a Dream</em>, turned from a scanned plain text into structured data: 2,261 headword entries and 5,126 interpretation paragraphs (about 125,000 words), with the page of the 1901 edition taken from the book's own index and its \"See ...\" cross-references. JSONL and CSV; the build script (Python standard library only) is included.</p><p>The wording is kept as printed. The book is a 1901 fortune-telling text, not research, and contains predictions and stereotypes of its time; OCR and content limitations are documented in the README.</p><p>The original text is in the public domain; the structuring, cleaning and script are released under CC0 1.0.</p>",
+  "creators": [{ "name": "Mystika" }],
+  "license": "cc0-1.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "dreams",
+    "dream interpretation",
+    "dream dictionary",
+    "folklore",
+    "historical text",
+    "public domain",
+    "19th century"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://huggingface.co/datasets/npobognik/miller-dream-dictionary",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    }
+  ]
+}
