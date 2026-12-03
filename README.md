@@ -118,6 +118,10 @@ The wording of the entries is not corrected or modernised.
 
 The dream dictionary on [Mystika](https://mystika.today/dream-meanings/) shows Miller's entry next to each modern dream meaning, so readers can see what the 1901 book actually says ([in Spanish](https://mystika.today/es/suenos/)). The article [What Miller's dream book actually says](https://mystika.today/articles/what-millers-dream-book-actually-says/) counts how many entries warn of death, illness or enemies and how many promise good fortune.
 
+## See also
+
+- [Waite's The Pictorial Key to the Tarot (1910), structured](https://huggingface.co/datasets/npobognik/pictorial-key-to-the-tarot) ([GitHub](https://github.com/siteboss777-lgtm/pictorial-key-to-the-tarot), [DOI 10.5281/zenodo.24793391](https://doi.org/10.5281/zenodo.24793391)), a companion dataset from the same period: all 78 tarot cards with Waite's upright and reversed meanings.
+
 ## Citation
 
 Archived on Zenodo: [10.5281/zenodo.24792457](https://doi.org/10.5281/zenodo.24792457) (all versions; v1.0 is [10.5281/zenodo.24792458](https://doi.org/10.5281/zenodo.24792458)).
