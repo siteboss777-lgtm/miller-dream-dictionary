@@ -31,6 +31,8 @@ Gustavus Hindman Miller's dream dictionary, *Ten Thousand Dreams Interpreted, or
 
 The book is in the public domain. This dataset is released under **CC0 1.0**: use it for anything, no attribution required.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24792457.svg)](https://doi.org/10.5281/zenodo.24792457)
+
 ## Why
 
 Miller's book is the source behind a large share of the dream meanings repeated online, usually without saying so and often changed beyond recognition. A structured copy makes it easy to check what Miller actually wrote, to compare later dream books against him, or to study how a popular 1901 text talks about luck, money, marriage and class.
@@ -115,6 +117,21 @@ The wording of the entries is not corrected or modernised.
 ## Used in
 
 The dream dictionary on [Mystika](https://mystika.today/dream-meanings/) shows Miller's entry next to each modern dream meaning, so readers can see what the 1901 book actually says ([in Spanish](https://mystika.today/es/suenos/)). The article [What Miller's dream book actually says](https://mystika.today/articles/what-millers-dream-book-actually-says/) counts how many entries warn of death, illness or enemies and how many promise good fortune.
+
+## Citation
+
+Archived on Zenodo: [10.5281/zenodo.24792457](https://doi.org/10.5281/zenodo.24792457) (all versions; v1.0 is [10.5281/zenodo.24792458](https://doi.org/10.5281/zenodo.24792458)).
+
+```bibtex
+@dataset{miller_dream_dictionary_structured,
+  title     = {Miller's Ten Thousand Dreams Interpreted (1901), structured},
+  author    = {{Mystika}},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24792457},
+  url       = {https://doi.org/10.5281/zenodo.24792457}
+}
+```
 
 ## License
 
