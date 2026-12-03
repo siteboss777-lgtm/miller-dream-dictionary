@@ -43,10 +43,15 @@ Miller's book is the source behind a large share of the dream meanings repeated 
 | `interpretations` | `data/interpretations.jsonl`, `data/interpretations.csv` | 5,126 | one paragraph of an entry, usually one dream situation and its meaning |
 
 ```python
-from datasets import load_dataset
+import pandas as pd
 
-entries = load_dataset("<this-repo>", "entries", split="train")
-paragraphs = load_dataset("<this-repo>", "interpretations", split="train")
+base = "https://raw.githubusercontent.com/siteboss777-lgtm/miller-dream-dictionary/master/data"
+entries = pd.read_json(f"{base}/entries.jsonl", lines=True)
+paragraphs = pd.read_json(f"{base}/interpretations.jsonl", lines=True)
+
+# or with 🤗 datasets
+from datasets import load_dataset
+entries = load_dataset("json", data_files=f"{base}/entries.jsonl", split="train")
 ```
 
 ### `entries`
