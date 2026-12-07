@@ -1,0 +1,4 @@
+{
+  "tables": ["entries", "interpretations"],
+  "python_package": "miller_dream_dictionary"
+}

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "miller-dream-dictionary"
+version = "1.0.0"
+description = "Gustavus Hindman Miller's dream dictionary Ten Thousand Dreams Interpreted (1901) as data: 2,261 entries and 5,126 interpretation paragraphs with page numbers and cross-references."
+readme = "README.md"
+license = "CC0-1.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Mystika" }]
+keywords = ["dreams", "dream-dictionary", "dream-interpretation", "miller", "folklore", "dataset", "public-domain"]
+classifiers = [
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Topic :: Games/Entertainment",
+  "Topic :: Text Processing :: General",
+]
+
+[project.urls]
+Homepage = "https://github.com/siteboss777-lgtm/miller-dream-dictionary"
+Dataset = "https://huggingface.co/datasets/npobognik/miller-dream-dictionary"
+DOI = "https://doi.org/10.5281/zenodo.24792457"
+"Dream meanings today" = "https://mystika.today/dream-meanings/"
+
+[tool.setuptools.package-data]
+miller_dream_dictionary = ["data/*.jsonl", "py.typed"]

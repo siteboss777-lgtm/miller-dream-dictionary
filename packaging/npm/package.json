@@ -1,0 +1,14 @@
+{
+  "name": "miller-dream-dictionary",
+  "version": "1.0.0",
+  "description": "Gustavus Hindman Miller's dream dictionary Ten Thousand Dreams Interpreted (1901) as data: 2,261 entries and 5,126 interpretation paragraphs with page numbers and cross-references.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": ["index.js", "index.d.ts", "data/", "LICENSE"],
+  "keywords": ["dreams", "dream-dictionary", "dream-interpretation", "miller", "folklore", "dataset", "json", "public-domain"],
+  "homepage": "https://github.com/siteboss777-lgtm/miller-dream-dictionary#readme",
+  "repository": {"type": "git", "url": "git+https://github.com/siteboss777-lgtm/miller-dream-dictionary.git", "directory": "packaging/npm"},
+  "bugs": "https://github.com/siteboss777-lgtm/miller-dream-dictionary/issues",
+  "author": "Mystika (https://mystika.today)",
+  "license": "CC0-1.0"
+}
